@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Portal Berita Kabupaten Batang",
+  "description": "Website berita resmi Pemerintah Kabupaten Batang dengan desain modern, responsif, dan didukung oleh AI untuk ringkasan berita.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
